@@ -1,0 +1,930 @@
+{
+  "site": "https://pumps.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/11/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/12/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/13/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/14/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/15/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/16/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/17/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/18/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/19/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/20/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/21/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/22/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/23/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/24/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/25/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/26/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/27/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/28/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/29/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/30/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/31/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/32/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/33/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/34/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/35/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/36/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/37/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/38/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/39/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/40/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/41/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/42/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/category/dewatering-pump/",
+      "score": 87
+    },
+    {
+      "url": "/category/dewatering-pump/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/dewatering-pump/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/dewatering-pump/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/dewatering-pump/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/dredging-pump/",
+      "score": 87
+    },
+    {
+      "url": "/category/dredging-pump/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/dredging-pump/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/dredging-pump/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/dredging-pump/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/fabrikasi-sistem-pompa/",
+      "score": 87
+    },
+    {
+      "url": "/category/fabrikasi-sistem-pompa/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/fabrikasi-sistem-pompa/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/fabrikasi-sistem-pompa/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/fabrikasi-sistem-pompa/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-air/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-air/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-air/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-air/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-air/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-air/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-air/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-air/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-air/page/9/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-ban/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-ban/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-ban/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-ban/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-ban/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-ban/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-ban/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-ban/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-ban/page/9/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-galon/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-galon/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-galon/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-galon/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-galon/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-konstruksi/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-konstruksi/page/9/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-lumpur/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-lumpur/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-lumpur/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-lumpur/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-lumpur/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-minyak/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-minyak/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-minyak/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-minyak/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-minyak/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-oli/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-oli/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-oli/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-oli/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-oli/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-otomotif/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-otomotif/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-otomotif/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-otomotif/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-otomotif/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-otomotif/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-otomotif/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-otomotif/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-otomotif/page/9/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-rumah-tangga/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-rumah-tangga/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-rumah-tangga/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-rumah-tangga/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-rumah-tangga/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-tambang/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-tambang/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pompa-tambang/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-tambang/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-tambang/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-tambang/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-tambang/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-tambang/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/category/pompa-tambang/page/9/",
+      "score": 87
+    },
+    {
+      "url": "/category/pontoon-dredger/",
+      "score": 87
+    },
+    {
+      "url": "/category/pontoon-dredger/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pontoon-dredger/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pontoon-dredger/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pontoon-dredger/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/pump-package/",
+      "score": 87
+    },
+    {
+      "url": "/category/pump-package/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/pump-package/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pump-package/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pump-package/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/servis-pompa-industri/",
+      "score": 87
+    },
+    {
+      "url": "/category/servis-pompa-industri/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/servis-pompa-industri/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/servis-pompa-industri/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/servis-pompa-industri/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/slurry-pump/",
+      "score": 87
+    },
+    {
+      "url": "/category/slurry-pump/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/slurry-pump/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/slurry-pump/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/slurry-pump/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-konstruksi/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-konstruksi/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-konstruksi/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/sparepart-pompa-konstruksi/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/sparepart-pompa-konstruksi/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-otomotif/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-otomotif/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-otomotif/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/sparepart-pompa-otomotif/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/sparepart-pompa-otomotif/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-tambang/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-tambang/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/sparepart-pompa-tambang/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/sparepart-pompa-tambang/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/sparepart-pompa-tambang/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/submersible-pump/",
+      "score": 87
+    },
+    {
+      "url": "/category/submersible-pump/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/submersible-pump/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/submersible-pump/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/submersible-pump/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/",
+      "score": 87
+    },
+    {
+      "url": "/jual/dewatering/",
+      "score": 90
+    },
+    {
+      "url": "/jual/dredging/",
+      "score": 90
+    },
+    {
+      "url": "/jual/hydraulic/",
+      "score": 90
+    },
+    {
+      "url": "/jual/pompa-air/",
+      "score": 87
+    },
+    {
+      "url": "/jual/pompa-ban/",
+      "score": 87
+    },
+    {
+      "url": "/jual/pompa-galon/",
+      "score": 90
+    },
+    {
+      "url": "/jual/pompa-lumpur/",
+      "score": 87
+    },
+    {
+      "url": "/jual/pompa-minyak/",
+      "score": 87
+    },
+    {
+      "url": "/jual/pompa-oli/",
+      "score": 87
+    },
+    {
+      "url": "/jual/pump-package/",
+      "score": 90
+    },
+    {
+      "url": "/jual/slurry/",
+      "score": 90
+    },
+    {
+      "url": "/jual/submersible/",
+      "score": 90
+    },
+    {
+      "url": "/produk/100-heavy-duty-hydraulic-submersible-slurry-pump-goodwin/",
+      "score": 87
+    },
+    {
+      "url": "/produk/100-l-light-duty-hydraulic-submersible-slurry-pump-goodwin/",
+      "score": 87
+    },
+    {
+      "url": "/produk/100-xp-heavy-duty-hydraulic-goodwin/",
+      "score": 87
+    },
+    {
+      "url": "/produk/100-xpl-light-duty-hydraulic-goodwin/",
+      "score": 87
+    },
+    {
+      "url": "/produk/100-xpsc-submersible-slurry-pump-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/100mm-submersible-slurry-pumps-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/150mm-submersible-slurry-pump-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/200mm-submersible-slurry-pumps-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/accessories-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/automated-tlp-system-eddy-pump/",
+      "score": 87
+    },
+    {
+      "url": "/produk/autonomous-moddredge-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/cable-dredge-eddy-pump/",
+      "score": 87
+    },
+    {
+      "url": "/produk/clear-liquids-end-suction-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/diver-operated-dredge-eddy-pump/",
+      "score": 87
+    },
+    {
+      "url": "/produk/dredge-sled-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/drinking-water-certified-end-suction-pioneer-pumps/",
+      "score": 87
+    },
+    {
+      "url": "/produk/dwhh-dirty-water-high-head-pump-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/eddy-pump/",
+      "score": 87
+    },
+    {
+      "url": "/produk/electricpak-packages-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/electricpak-variable-frequency-drive-vfd-pioneer-pumps/",
+      "score": 87
+    },
+    {
+      "url": "/produk/enclosed-diesel-packages-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/excavator-pump-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/flooded-suction-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/goodwin/",
+      "score": 87
+    },
+    {
+      "url": "/produk/gs-series-wet-prime-centrifugal-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/gt-series-wet-prime-centrifugal-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/high-head-clear-liquids-end-suction-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/high-head-high-viscosity-eddy-pump/",
+      "score": 87
+    },
+    {
+      "url": "/produk/hydraulic-submersible-slurry-pumps-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/large-surface-pumps-packages-pioneer-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/minetuff-series-submersible-dewatering-pioneer-pumps/",
+      "score": 87
+    },
+    {
+      "url": "/produk/minetuff-series-submersible-dewatering-repair-kits-pioneer-pumps/",
+      "score": 87
+    },
+    {
+      "url": "/produk/mini-auger-moddredge-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/naval-marine-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/open-diesel-packages-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/pioneer-pump/",
+      "score": 87
+    },
+    {
+      "url": "/produk/priming-system-parts-repair-kits-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/pump-repair-kits-pioneer/",
+      "score": 91
+    },
+    {
+      "url": "/produk/pump-shaft-assemblies-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/self-priming-excavator-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/self-priming-pumps-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/skid-mounted-booster-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/slurry-pumps-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/solids-handling-end-suction-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/stainless-steel-submersible-pump-goodwin/",
+      "score": 91
+    },
+    {
+      "url": "/produk/subdredge-rov-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/submersible-dewatering-pumps-packages-pioneer/",
+      "score": 91
+    },
+    {
+      "url": "/produk/submersible-electricpak-control-panels/",
+      "score": 91
+    },
+    {
+      "url": "/produk/submersible-electricpak-pioneer-pumps/",
+      "score": 91
+    },
+    {
+      "url": "/produk/submersible-slurry-pumps-eddy-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/submersible-slurry-pumps-goodwin/",
+      "score": 91
+    }
+  ]
+}
