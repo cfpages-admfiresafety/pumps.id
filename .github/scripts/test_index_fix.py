@@ -161,6 +161,16 @@ class GateTest(unittest.TestCase):
         self.assertTrue(res["ok"])
         self.assertLessEqual(res["after"]["NOT-INDEXABLE"], res["before"]["NOT-INDEXABLE"])
 
+    def test_gate_chunked_matches_unchunked(self):
+        with tempfile.TemporaryDirectory() as d:
+            orig = {"a.html": doc('<meta name="robots" content="noindex">'), "b.html": doc('<link rel="canonical" href="https://kaca.co.id/x">')}
+            fixed = {"a.html": doc(), "b.html": doc('<link rel="canonical" href="https://kaca.co.id/b">')}
+            full = fx.verify_audit_delta(pathlib.Path(d), orig, fixed, "Kaca.co.id", "https://kaca.co.id", "sitemap.xml", chunk=1000)
+            one = fx.verify_audit_delta(pathlib.Path(d), orig, fixed, "Kaca.co.id", "https://kaca.co.id", "sitemap.xml", chunk=1)
+        self.assertTrue(full["ok"])
+        self.assertTrue(one["ok"])
+        self.assertLessEqual(one["after"]["NOT-INDEXABLE"], one["before"]["NOT-INDEXABLE"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

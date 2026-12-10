@@ -345,26 +345,30 @@ def _load_audit_mod():
     return mod
 
 
-def _audit_verdicts(audit, texts, brand, base_url, disallow, sitemap, today):
-    with tempfile.TemporaryDirectory() as d:
-        troot = Path(d)
-        for rel, t in texts.items():
-            fp = troot / rel
-            fp.parent.mkdir(parents=True, exist_ok=True)
-            fp.write_text(t, encoding="utf-8", errors="surrogateescape")
-        files = sorted(troot.rglob("*.html"), key=lambda p: p.relative_to(troot).as_posix())
-        pages = audit.build_pages(troot, files, brand, 0.75, today, True)
-        out = {}
-        for url, page in pages.items():
-            try:
-                res = audit.evaluate(page, brand=brand, disallow=disallow, sitemap=sitemap, today=today, fetch_live=False, base_url=base_url, dup_threshold=0.75)
-                out[url] = res["verdict"]
-            except Exception:  # noqa: BLE001
-                out[url] = "NOT-INDEXABLE"
-        return out
+def _audit_verdicts(audit, texts, brand, base_url, disallow, sitemap, today, chunk=1000):
+    items = list(texts.items())
+    out = {}
+    step = max(1, chunk)
+    for start in range(0, len(items), step):
+        part = dict(items[start:start + step])
+        with tempfile.TemporaryDirectory() as d:
+            troot = Path(d)
+            for rel, t in part.items():
+                fp = troot / rel
+                fp.parent.mkdir(parents=True, exist_ok=True)
+                fp.write_text(t, encoding="utf-8", errors="surrogateescape")
+            files = sorted(troot.rglob("*.html"), key=lambda p: p.relative_to(troot).as_posix())
+            pages = audit.build_pages(troot, files, brand, 0.75, today, True)
+            for url, page in pages.items():
+                try:
+                    res = audit.evaluate(page, brand=brand, disallow=disallow, sitemap=sitemap, today=today, fetch_live=False, base_url=base_url, dup_threshold=0.75)
+                    out[url] = res["verdict"]
+                except Exception:  # noqa: BLE001
+                    out[url] = "NOT-INDEXABLE"
+    return out
 
 
-def verify_audit_delta(root, originals, fixed, brand, base_url, sitemap_rel):
+def verify_audit_delta(root, originals, fixed, brand, base_url, sitemap_rel, chunk=1000):
     audit = _load_audit_mod()
     if audit is None:
         return {"ok": True, "skipped": "indexability_audit.py not found beside index_fix.py"}
@@ -375,8 +379,8 @@ def verify_audit_delta(root, originals, fixed, brand, base_url, sitemap_rel):
     disallow = audit.parse_robots(robots_path.read_text(encoding="utf-8", errors="replace"))[0] if robots_path.is_file() else []
     sm_path = audit.resolve_sitemap(root, sitemap_rel)
     sitemap = audit.parse_sitemap(sm_path.read_text(encoding="utf-8", errors="replace")) if sm_path else {}
-    before = _audit_verdicts(audit, originals, brand, base_url, disallow, sitemap, today)
-    after = _audit_verdicts(audit, fixed, brand, base_url, disallow, sitemap, today)
+    before = _audit_verdicts(audit, originals, brand, base_url, disallow, sitemap, today, chunk)
+    after = _audit_verdicts(audit, fixed, brand, base_url, disallow, sitemap, today, chunk)
     rank = {"NOT-INDEXABLE": 0, "FIX-FIRST": 1, "WORTHY": 2}
     regressions = [u for u in before if u in after and rank.get(after[u], 0) < rank.get(before[u], 0)]
 
@@ -405,6 +409,7 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     p.add_argument("--max-changes", type=int, default=0)
     p.add_argument("--allow-untracked", action="store_true")
     p.add_argument("--no-verify", action="store_true")
+    p.add_argument("--verify-chunk", type=int, default=1000)
     return p.parse_args(argv)
 
 
@@ -451,7 +456,7 @@ def run(args: argparse.Namespace) -> int:
     verify_enabled = not getattr(args, "no_verify", False)
     if planned and verify_enabled:
         fixed_map = {rel: (planned[rel][1] if rel in planned else t) for rel, t in originals.items()}
-        gate = verify_audit_delta(root, originals, fixed_map, brand, args.base_url, args.sitemap)
+        gate = verify_audit_delta(root, originals, fixed_map, brand, args.base_url, args.sitemap, getattr(args, "verify_chunk", 1000))
         report["verify"] = gate
         if not gate["ok"]:
             print(json.dumps({"status": "verify-failed", "regressions": gate.get("regressions", [])[:10], "before": gate.get("before"), "after": gate.get("after")}))
